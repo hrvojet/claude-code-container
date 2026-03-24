@@ -1,8 +1,8 @@
 # Containerized claude-code
 
-#### This project runs `claude-code` in Docker container.
+#### This project builds and runs `claude-code` in Docker container.
 
-All of the code was taken from [Pavel's](https://www.pavelp.cz/posts/eng-podman-claude/) blog. Check it out, it covers a lot more stuff than this README.
+A lot of stuff was taken from [Pavel's](https://www.pavelp.cz/posts/eng-podman-claude/) blog. Check it out, it covers a bit more than this README.
 
 The difference is that Pavel uses `opensuse/leap:16` image, while this project uses `debian:trixie`, along with bind-mount requirement.
 
@@ -43,7 +43,7 @@ podman run -d \
     dev-claude-ai:latest \
     sleep infinity
 ```
-Then connect with
+Then connect with:
 ```bash
 podman exec -it claude-dev bash
 ```
