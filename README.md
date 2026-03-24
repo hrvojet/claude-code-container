@@ -1,4 +1,4 @@
-# Containerized claude-code
+# Claude-code container
 
 #### This project builds and runs `claude-code` in Docker container.
 
